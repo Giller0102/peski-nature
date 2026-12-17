@@ -1,0 +1,24 @@
+.icon-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background-color: rgba(255, 255, 255, 0.5); 
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.group:hover .icon-box {
+    background-color: #C45D3E;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px -5px rgba(196, 93, 62, 0.2);
+}
+
+.group:hover .icon-box img {
+    filter: brightness(0) invert(1); 
+}
+
+#amenities p {
+    min-height: 60px;
+}
